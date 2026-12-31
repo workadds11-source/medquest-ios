@@ -1,0 +1,42 @@
+workflows:
+  ios-unsigned:
+    name: MedQuest unsigned IPA
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Restore icon
+        script: |
+          set -euo pipefail
+          for n in icon-1024 icon-1024-dark icon-1024-tinted; do
+            base64 -D -i "MedQuest/Assets.xcassets/AppIcon.appiconset/$n.png.b64" -o "MedQuest/Assets.xcassets/AppIcon.appiconset/$n.png"
+          done
+          ls -lh MedQuest/Assets.xcassets/AppIcon.appiconset/
+      - name: Build unsigned
+        script: |
+          set -euo pipefail
+          xcodebuild -quiet -project MedQuest.xcodeproj -scheme MedQuest -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' | head -1)
+          if [ -z "$APP" ] || [ ! -d "$APP" ]; then
+            echo "ERROR: no .app found in build/Build/Products/Release-iphoneos"
+            exit 1
+          fi
+          echo "App bundle: $APP"
+          ls -la "$APP"
+          rm -rf Payload MedQuest-unsigned.ipa MedQuest-unsigned.zip
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry MedQuest-unsigned.ipa Payload
+          SIZE=$(stat -f%z MedQuest-unsigned.ipa)
+          echo "IPA size: $SIZE bytes"
+          if [ "$SIZE" -le 102400 ]; then
+            echo "ERROR: IPA is $SIZE bytes (<=100KB), build product is missing or empty"
+            exit 1
+          fi
+          unzip -l MedQuest-unsigned.ipa | head -40
+          cp MedQuest-unsigned.ipa MedQuest-unsigned.zip
+          ls -lh MedQuest-unsigned.zip
+    artifacts:
+      - MedQuest-unsigned.ipa
+      - MedQuest-unsigned.zip

@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		00000000000000000000B064 /* MedQuestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B000 /* MedQuestApp.swift */; };
+		00000000000000000000B065 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B001 /* Brand.swift */; };
+		00000000000000000000B066 /* ComponentLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B002 /* ComponentLibrary.swift */; };
+		00000000000000000000B067 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B003 /* Models.swift */; };
+		00000000000000000000B068 /* QuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B004 /* QuestionBank.swift */; };
+		00000000000000000000B069 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B005 /* Store.swift */; };
+		00000000000000000000B06A /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B006 /* SoundPlayer.swift */; };
+		00000000000000000000B06B /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B007 /* LessonView.swift */; };
+		00000000000000000000B06C /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B008 /* Views.swift */; };
+		00000000000000000000B0C8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000B032 /* Assets.xcassets */; };
+		00000000000000000000B000 /* MedQuestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedQuestApp.swift; sourceTree = "<group>"; };
+		00000000000000000000B001 /* Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Brand.swift; sourceTree = "<group>"; };
+		00000000000000000000B002 /* ComponentLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentLibrary.swift; sourceTree = "<group>"; };
+		00000000000000000000B003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		00000000000000000000B004 /* QuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBank.swift; sourceTree = "<group>"; };
+		00000000000000000000B005 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		00000000000000000000B006 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
+		00000000000000000000B007 /* LessonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonView.swift; sourceTree = "<group>"; };
+		00000000000000000000B008 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		00000000000000000000B032 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00000000000000000000B033 /* MedQuest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MedQuest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000B03C = {isa = PBXGroup; children = (00000000000000000000B03D, 00000000000000000000B03E); sourceTree = "<group>"; };
+		00000000000000000000B03D /* MedQuest */ = {isa = PBXGroup; children = (00000000000000000000B000, 00000000000000000000B001, 00000000000000000000B002, 00000000000000000000B003, 00000000000000000000B004, 00000000000000000000B005, 00000000000000000000B006, 00000000000000000000B007, 00000000000000000000B008, 00000000000000000000B032); path = MedQuest; sourceTree = "<group>"; };
+		00000000000000000000B03E /* Products */ = {isa = PBXGroup; children = (00000000000000000000B033); name = Products; sourceTree = "<group>"; };
+		00000000000000000000B046 /* MedQuest */ = {
+			isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000B050;
+			buildPhases = (00000000000000000000B047, 00000000000000000000B048);
+			buildRules = (); dependencies = (); name = MedQuest;
+			productName = MedQuest; productReference = 00000000000000000000B033;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000B049 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = {00000000000000000000B046 = {CreatedOnToolsVersion = 15.0;};};}; buildConfigurationList = 00000000000000000000B051; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 00000000000000000000B03C; productRefGroup = 00000000000000000000B03E; projectDirPath = ""; projectRoot = ""; targets = (00000000000000000000B046); };
+		00000000000000000000B047 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000B064, 00000000000000000000B065, 00000000000000000000B066, 00000000000000000000B067, 00000000000000000000B068, 00000000000000000000B069, 00000000000000000000B06A, 00000000000000000000B06B, 00000000000000000000B06C); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000B048 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000B0C8); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000B05A /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_OPTIMIZATION_LEVEL = -Onone;}; name = Debug; };
+		00000000000000000000B05B /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; ENABLE_STRICT_OBJC_MSGSEND = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_COMPILATION_MODE = wholemodule;}; name = Release; };
+		00000000000000000000B05C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "MedQuest"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchStoryboardName = ""; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.mosab.medquest; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES;}; name = Debug; };
+		00000000000000000000B05D /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "MedQuest"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchStoryboardName = ""; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.mosab.medquest; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES;}; name = Release; };
+		00000000000000000000B050 = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000B05C, 00000000000000000000B05D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		00000000000000000000B051 = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000B05A, 00000000000000000000B05B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 00000000000000000000B049;
+}
