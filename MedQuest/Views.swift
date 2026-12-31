@@ -294,7 +294,6 @@ struct ReviewView: View {
                 }.padding(20)
             }
             .navigationBarHidden(true)
-            .onAppear { nodePulse = true }
             .fullScreenCover(item: $session) { LessonView(session: $0) }
         }
     }
@@ -509,7 +508,6 @@ struct ProfileView: View {
                 }.padding(20)
             }
             .navigationBarHidden(true)
-            .onAppear { nodePulse = true }
             .confirmationDialog("Reset all progress?", isPresented: $showReset, titleVisibility: .visible) {
                 Button("Yes, reset everything", role: .destructive) { store.resetAll() }
                 Button("Cancel", role: .cancel) {}

@@ -1,7 +1,7 @@
 import Foundation
 
 struct Fact { let term: String; let definition: String; let topic: String }
-struct Subject {
+struct Subject: Identifiable {
     let id: String; let name: String; let english: String
     let icon: String; let source: String; let facts: [Fact]
     var units: Int { 2 }
